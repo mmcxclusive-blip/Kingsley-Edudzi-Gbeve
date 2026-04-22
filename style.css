@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 40px;
+  background-color: #f5f5f5;
+}
+
+h1 {
+  color: #333;
+}
+
+h2 {
+  color: #555;
+  font-weight: normal;
+}
+
+/* Buttons */
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: 1px solid #999;
+  background-color: #eaeaea;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #dcdcdc;
+}
+
+/* Info box */
+#info {
+  display: none;
+  margin: 20px auto;
+  padding: 15px;
+  width: 260px;
+  background-color: white;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+/* Profile picture */
+#profilePic {
+  display: none;
+  margin-top: 10px;
+  text-align: center;
+}
+
+#profilePic img {
+  width: 120px;
+}
